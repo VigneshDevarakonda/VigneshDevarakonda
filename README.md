@@ -2,7 +2,7 @@
 
 # Hi, I'm Vignesh Devarakonda 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=AI+Engineer+in+the+making;Building+agent+systems+%26+RAG+pipelines;Computer+vision+%7C+LLMs+%7C+Python;Shipping+projects%2C+not+just+tutorials" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=AI+Engineer+in+the+making;Building+agent+systems+%26+RAG+pipelines;Computer+vision+%7C+LLMs+%7C+Python;Shipping+projects%2C+not+just+tutorials" alt="Typing animation" />
 
 <br/>
 
